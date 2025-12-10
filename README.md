@@ -1,7 +1,7 @@
 # Real-Time Orders Analytics Pipeline
 
 This project explores what a **real streaming data pipeline** feels like end-to-end.  
-Instead of writing CSVs or pretending batch is streaming, this setup uses **Kafka + Spark Structured Streaming + Parquet + DuckDB + FastAPI + Grafana** to model a practical data flow similar to what you’d find in production.
+Instead of writing CSVs or pretending batch is streaming, this setup uses **Kafka + Spark Structured Streaming + Iceberg + DuckDB + FastAPI + Grafana** to model a practical data flow similar to what you’d find in production.
 
 The goal here isn’t to build fancy dashboards.  
 The goal is **reliable data engineering**: ingestion → processing → storage → analytics → API → visualization.
