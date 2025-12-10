@@ -1,0 +1,14 @@
+apiVersion: 1
+
+datasources:
+  - name: DuckDB API
+    type: grafana-infinity-datasource
+    access: proxy
+    url: http://duckdb-api:8000
+    isDefault: true
+    jsonData:
+      url_options:
+        headers:
+          - name: Content-Type
+            value: application/json
+    editable: true
